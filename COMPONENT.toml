@@ -3,7 +3,7 @@ name = "SigmaOS-godot2"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "godot2 component"
+description = "Godot game engine compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
