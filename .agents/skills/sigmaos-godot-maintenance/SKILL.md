@@ -1,6 +1,6 @@
 ---
 name: sigmaos-godot-maintenance
-description: Maintain SigmaOS-godot (system): SigmaOS integration for Godot game engine: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-godot (system): SigmaOS integration for Godot game engine: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-godot Maintenance & Parity Skill
