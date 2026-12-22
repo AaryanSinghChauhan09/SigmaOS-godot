@@ -4,7 +4,7 @@ SigmaOS integration for Godot game engine: package management, config deployment
 
 ## Component contract
 
-- **Provides:** app-manager:godot
+- **Provides:** `app-manager:godot`
 - **Maturity:** Implemented
 - **Language:** shell
 
