@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-godot` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-godot` |
 | **Kebab** | `godot` |
-| **Description** | SigmaOS integration for Godot game engine: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Godot game engine: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
